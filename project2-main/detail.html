@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place Details | Fieldnote</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container-xl">
+        <a class="navbar-brand fw-bold" href="index.html" aria-label="Fieldnote home">Fieldnote.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#primaryDrawer" aria-controls="primaryDrawer" aria-expanded="false" aria-label="Open navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Discover</a></li>
+          <li class="nav-item"><a class="nav-link active" href="detail.html" aria-current="page">Details</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul></div>
+        <div class="nav-actions ms-lg-3">
+          <button id="themeToggle" class="btn btn-outline-primary theme-control" type="button" aria-pressed="false">Dark mode</button>
+          <a class="saved-badge" href="index.html#catalogue" aria-label="View saved items">Saved <span id="savedCount" class="badge" aria-live="polite">0</span></a>
+        </div>
+      </div>
+    </nav>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="primaryDrawer" aria-labelledby="drawerTitle">
+      <div class="offcanvas-header"><h2 class="offcanvas-title" id="drawerTitle">Menu</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation"></button></div>
+      <div class="offcanvas-body"><ul class="navbar-nav gap-2"><li><a class="nav-link" href="index.html">Discover</a></li><li><a class="nav-link active" href="detail.html" aria-current="page">Details</a></li><li><a class="nav-link" href="contact.html">Contact</a></li></ul></div>
+    </div>
+  </header>
+
+  <main class="container-xl detail-page">
+    <nav aria-label="Breadcrumb" class="breadcrumb-nav"><a href="index.html">Discover</a><span aria-hidden="true">/</span><span id="breadcrumbTitle">Place detail</span></nav>
+    <p id="detailCategory" class="eyebrow">Gallery</p>
+    <h1 id="detailTitle">Art Gallery of Ontario</h1>
+    <p id="detailLead" class="detail-lead">Canadian and international art in a landmark Toronto museum.</p>
+    <div class="row g-5">
+      <article class="md:col-8 detail-main">
+        <img id="detailImage" class="detail-image" src="https://images.unsplash.com/photo-1577083288073-40892c0860a4?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Modern gallery interior with artwork">
+        <div class="detail-copy">
+          <h2>Overview</h2>
+          <p id="detailDescription">The AGO pairs major collections with welcoming public spaces and a lively rotation of exhibitions.</p>
+          <button id="readMoreButton" class="text-toggle" type="button" aria-expanded="false" aria-controls="readMoreContent">Read more</button>
+          <p id="readMoreContent" class="read-more" hidden>Allow a full afternoon for the collection. Free Wi-Fi, accessible entrances and family facilities make repeat visits easy.</p>
+        </div>
+        <div class="accordion" id="detailFaq">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faqOne" aria-expanded="true" aria-controls="faqOne">Is there an admission fee?</button></h3>
+            <div id="faqOne" class="accordion-collapse collapse show" data-bs-parent="#detailFaq"><div class="accordion-body">Admission varies by exhibition. Check ahead for the latest public ticket prices.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faqTwo" aria-expanded="false" aria-controls="faqTwo">How do I get there?</button></h3>
+            <div id="faqTwo" class="accordion-collapse collapse" data-bs-parent="#detailFaq"><div class="accordion-body">The gallery is close to central transit routes and has accessible entrances on Dundas Street West.</div></div>
+          </div>
+        </div>
+      </article>
+      <aside class="md:col-4" aria-label="Place information">
+        <div class="detail-sidebar">
+          <dl class="metadata-list">
+            <div><dt>Neighbourhood</dt><dd id="detailNeighbourhood">Downtown West</dd></div>
+            <div><dt>Type</dt><dd id="detailType">Art museum</dd></div>
+            <div><dt>Time needed</dt><dd id="detailDuration">2–3 hours</dd></div>
+            <div><dt>Status</dt><dd id="openStatus" aria-live="polite">Checking status</dd></div>
+          </dl>
+          <div class="stats-grid" aria-label="At a glance">
+            <div><strong id="detailRating">4.8</strong><span>Rating</span></div>
+            <div><strong id="detailPrice">$</strong><span>Price</span></div>
+          </div>
+          <button id="detailSaveButton" class="btn btn-solid theme-primary w-100" type="button" aria-pressed="false">Save place</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container-xl footer-content"><p class="mb-0">&copy; 2026 Fieldnote</p><nav aria-label="Footer navigation"><a href="index.html">Discover</a><a href="contact.html">Suggest a place</a></nav></div></footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

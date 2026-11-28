@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Fieldnote</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg" aria-label="Primary navigation">
+      <div class="container-xl">
+        <a class="navbar-brand fw-bold" href="index.html" aria-label="Fieldnote home">Fieldnote.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#primaryDrawer" aria-controls="primaryDrawer" aria-expanded="false" aria-label="Open navigation"><span class="navbar-toggler-icon"></span></button>
+        <div class="collapse navbar-collapse"><ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="index.html">Discover</a></li>
+          <li class="nav-item"><a class="nav-link" href="detail.html">Details</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+        </ul></div>
+        <div class="nav-actions ms-lg-3">
+          <button id="themeToggle" class="btn btn-outline-primary theme-control" type="button" aria-pressed="false">Dark mode</button>
+          <a class="saved-badge" href="index.html#catalogue" aria-label="View saved items">Saved <span id="savedCount" class="badge" aria-live="polite">0</span></a>
+        </div>
+      </div>
+    </nav>
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="primaryDrawer" aria-labelledby="drawerTitle">
+      <div class="offcanvas-header"><h2 class="offcanvas-title" id="drawerTitle">Menu</h2><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close navigation"></button></div>
+      <div class="offcanvas-body"><ul class="navbar-nav gap-2"><li><a class="nav-link" href="index.html">Discover</a></li><li><a class="nav-link" href="detail.html">Details</a></li><li><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li></ul></div>
+    </div>
+  </header>
+
+  <main class="container-xl contact-page">
+    <div class="row g-5 align-items-start">
+      <section class="lg:col-5">
+        <p class="eyebrow">Get in touch</p>
+        <h1>Have a place we should know?</h1>
+        <p class="contact-lead">Send a tip, correction or question to the Fieldnote team.</p>
+      </section>
+      <section class="lg:col-7" aria-labelledby="formTitle">
+        <h2 id="formTitle" class="visually-hidden">Suggestion form</h2>
+        <form id="contactForm" novalidate>
+          <div class="row g-3">
+            <div class="md:col-6"><label for="firstName" class="form-label">First name</label><input id="firstName" name="firstName" class="form-control" type="text" autocomplete="given-name" required><div id="firstNameError" class="invalid-feedback">Enter your first name.</div></div>
+            <div class="md:col-6"><label for="lastName" class="form-label">Last name</label><input id="lastName" name="lastName" class="form-control" type="text" autocomplete="family-name" required><div id="lastNameError" class="invalid-feedback">Enter your last name.</div></div>
+            <div class="md:col-12"><label for="email" class="form-label">Email</label><input id="email" name="email" class="form-control" type="email" autocomplete="email" required><div id="emailError" class="invalid-feedback">Enter a valid email address.</div></div>
+            <div class="md:col-12"><label for="topic" class="form-label">Topic</label><select id="topic" name="topic" class="form-select" required><option value="">Choose a topic</option><option>Suggest a place</option><option>Report a correction</option><option>General question</option></select><div id="topicError" class="invalid-feedback">Choose a topic.</div></div>
+            <div class="md:col-12">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-control" rows="6" maxlength="500" required></textarea>
+              <div class="character-row"><div id="messageError" class="invalid-feedback">Enter a message.</div><p id="characterCount" class="character-count" aria-live="polite">0 / 500</p></div>
+            </div>
+            <div class="md:col-12">
+              <div class="form-check"><input id="consent" name="consent" class="form-check-input" type="checkbox" required><label class="form-check-label" for="consent">I consent to the use of this message to respond to my enquiry.</label><div id="consentError" class="invalid-feedback">Consent is required.</div></div>
+            </div>
+            <div class="md:col-12"><button class="btn btn-solid theme-primary" type="submit">Send message</button></div>
+          </div>
+          <div id="confirmationMessage" class="confirmation" role="status" aria-live="polite" hidden></div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container-xl footer-content"><p class="mb-0">&copy; 2026 Fieldnote</p><nav aria-label="Footer navigation"><a href="index.html">Discover</a><a href="contact.html">Suggest a place</a></nav></div></footer>
+  <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
